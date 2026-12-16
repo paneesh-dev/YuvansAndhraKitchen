@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #351B17;
+    color: #351B17;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #F6EBD3;
+  }
+
+  h1, h2, h3, h4, .font-heritage {
+    font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Subtle traditional Andhra lotus & diamond lattice backdrop for deep maroon surfaces */
+.bg-andhra-pattern {
+  background-color: #701C20;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(196, 154, 80, 0.14) 0%, transparent 45%),
+    radial-gradient(circle at 80% 75%, rgba(196, 154, 80, 0.12) 0%, transparent 50%),
+    url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C49A50' stroke-opacity='0.08' stroke-width='1'%3E%3Cpath d='M32 4L40 24L60 32L40 40L32 60L24 40L4 32L24 24Z'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.bg-dark-heritage {
+  background-color: #351B17;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(112, 28, 32, 0.72) 0%, transparent 65%),
+    radial-gradient(circle at 80% 90%, rgba(196, 154, 80, 0.12) 0%, transparent 50%);
+}
+
+/* Warm parchment texture for traditional menu sections */
+.bg-parchment {
+  background-color: #F6EBD3;
+  background-image:
+    radial-gradient(ellipse at top left, rgba(255, 255, 255, 0.45), transparent 55%),
+    radial-gradient(ellipse at bottom right, rgba(196, 154, 80, 0.14), transparent 55%);
+}
+
+/* Antique gold ornamental double border */
+.gold-frame {
+  border: 1px solid rgba(196, 154, 80, 0.55);
+  box-shadow: inset 0 0 0 4px rgba(196, 154, 80, 0.12), 0 14px 36px -14px rgba(53, 27, 23, 0.16);
+}
+
+/* GPU-friendly seamless marquee track */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-scroll 30s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* GPU-friendly slow orbital rotation */
+@keyframes orbit-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbit-spin-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+.animate-orbit-slow {
+  will-change: transform;
+  animation: orbit-spin 36s linear infinite;
+}
+
+.animate-orbit-reverse {
+  will-change: transform;
+  animation: orbit-spin-reverse 48s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee,
+  .animate-orbit-slow,
+  .animate-orbit-reverse {
+    animation: none !important;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F6EBD3;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8B2025;
+  border-radius: 999px;
+  border: 2px solid #F6EBD3;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #701C20;
+}
