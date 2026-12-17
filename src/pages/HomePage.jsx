@@ -1,5 +1,6 @@
 import React from 'react';
 import AnimatedHero from '../components/AnimatedHero';
+import CateringBanner from '../components/CateringBanner';
 import RotatingProductShowcase from '../components/RotatingProductShowcase';
 import CatalogSection from '../components/CatalogSection';
 import ParallaxStory from '../components/ParallaxStory';
@@ -15,6 +16,7 @@ export default function HomePage() {
       <ParallaxStory />
       <TrustSection />
       <ContactSection />
+      <CateringBanner />
     </main>
   );
 }

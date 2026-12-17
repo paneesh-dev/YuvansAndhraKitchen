@@ -100,13 +100,65 @@
   animation: orbit-spin-reverse 48s linear infinite;
 }
 
+/* Gentle coconut palm frond breeze animation */
+@keyframes palm-sway {
+  0%, 100% {
+    transform: rotate(-1.8deg);
+  }
+  50% {
+    transform: rotate(2.2deg);
+  }
+}
+
+@keyframes palm-sway-reverse {
+  0%, 100% {
+    transform: rotate(1.4deg);
+  }
+  50% {
+    transform: rotate(-1.6deg);
+  }
+}
+
+.animate-palm-sway {
+  will-change: transform;
+  animation: palm-sway 6.5s ease-in-out infinite;
+}
+
+.animate-palm-sway-reverse {
+  will-change: transform;
+  animation: palm-sway-reverse 7.5s ease-in-out infinite;
+}
+
+/* Warm cream & golden Andhra village parchment backdrop */
+.bg-village-golden {
+  background-color: #F7E8C3;
+  background-image:
+    radial-gradient(circle at 50% 18%, rgba(255, 248, 224, 0.85) 0%, transparent 55%),
+    radial-gradient(circle at 12% 80%, rgba(196, 154, 80, 0.18) 0%, transparent 45%),
+    radial-gradient(circle at 88% 75%, rgba(196, 154, 80, 0.18) 0%, transparent 45%),
+    url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%239E7734' stroke-opacity='0.09' stroke-width='1'%3E%3Cpath d='M36 6L44 28L66 36L44 44L36 66L28 44L6 36L28 28Z'/%3E%3Ccircle cx='36' cy='36' r='5'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Traditional red & gold floral border strip */
+.andhra-floral-strip {
+  height: 14px;
+  background-color: #701C20;
+  background-image: url("data:image/svg+xml,%3Csvg width='36' height='14' viewBox='0 0 36 14' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23DFBE7E'%3E%3Ccircle cx='18' cy='7' r='3'/%3E%3Ccircle cx='11' cy='7' r='1.5' opacity='0.85'/%3E%3Ccircle cx='25' cy='7' r='1.5' opacity='0.85'/%3E%3Cpath d='M4 7L7 4L10 7L7 10Z' opacity='0.65'/%3E%3Cpath d='M26 7L29 4L32 7L29 10Z' opacity='0.65'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: center;
+  border-top: 2px solid #C49A50;
+  border-bottom: 2px solid #C49A50;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
   .animate-marquee,
   .animate-orbit-slow,
-  .animate-orbit-reverse {
+  .animate-orbit-reverse,
+  .animate-palm-sway,
+  .animate-palm-sway-reverse {
     animation: none !important;
   }
 }

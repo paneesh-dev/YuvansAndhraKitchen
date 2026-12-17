@@ -55,3 +55,8 @@ export function buildWhatsAppOrderUrl({ items, customer, subtotal, hasUnpricedIt
 export function buildGeneralWhatsAppUrl(customMessage = 'Hello Yuvan\'s Andhra Kitchen! I would like to order homemade pickles and podis.') {
   return `https://wa.me/${BRAND_INFO.whatsappNumber}?text=${encodeURIComponent(customMessage)}`;
 }
+
+export function buildCateringWhatsAppUrl() {
+  const message = 'Hello, I am interested in catering services. Please share the menu and pricing details.';
+  return `https://wa.me/${BRAND_INFO.whatsappNumber}?text=${encodeURIComponent(message)}`;
+}

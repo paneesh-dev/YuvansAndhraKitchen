@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import {
   ArrowLeft,
   CheckCircle2,
+  Info,
   MapPin,
   MessageCircle,
   Minus,
@@ -336,6 +337,11 @@ export default function CartPage() {
                         : formatINR(subtotal)}
                     </span>
                   </div>
+                </div>
+
+                <div className="flex items-start gap-2 rounded-xl bg-cream-light border border-gold/45 px-3.5 py-2.5 text-xs text-brown-muted">
+                  <Info className="w-4 h-4 text-maroon shrink-0 mt-0.5" />
+                  <span>Conditions apply on the delivery charges.</span>
                 </div>
 
                 <button

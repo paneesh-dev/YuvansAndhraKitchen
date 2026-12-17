@@ -1,34 +1,128 @@
-import React from 'react';
+import React, { useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
+import { motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowRight, Sparkles } from 'lucide-react';
 import FloatingFoodImage from './motion/FloatingFoodImage';
 import MagneticButton from './motion/MagneticButton';
 import OrnamentalDivider from './OrnamentalDivider';
+import {
+  CoconutTreeSvg,
+  DravidianTempleGopuramSvg,
+  VillageHutSvg,
+} from './village/VillageScenery';
 import { useMotionConfig } from '../hooks/useMotionConfig';
+import { PRODUCTS, formatINR } from '../data/products';
 
 const HEADLINE_WORDS = ['A', 'Taste', 'of', 'Andhra,', 'Made', 'with', 'Love.'];
+const SIGNATURE_AVAKAYA_PRICE = PRODUCTS.find((p) => p.id === 'mango-avakaya')?.prices?.['250g'];
 
 export default function AnimatedHero() {
   const { prefersReduced } = useMotionConfig();
+  const heroRef = useRef(null);
+  const { scrollYProgress } = useScroll({
+    target: heroRef,
+    offset: ['start start', 'end start'],
+  });
+
+  const templeParallaxY = useTransform(scrollYProgress, [0, 1], [0, prefersReduced ? 0 : 48]);
+  const palmParallaxY = useTransform(scrollYProgress, [0, 1], [0, prefersReduced ? 0 : 32]);
+  const bgParallaxY = useTransform(scrollYProgress, [0, 1], [0, prefersReduced ? 0 : 20]);
 
   return (
-    <section className="relative min-h-screen pt-24 pb-16 flex items-center overflow-hidden bg-andhra-pattern text-cream">
-      {/* Atmospheric Layered Background */}
-      <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
+    <section
+      ref={heroRef}
+      className="relative min-h-screen pt-24 pb-20 flex items-center overflow-hidden bg-andhra-pattern text-cream border-b-2 border-gold/60"
+    >
+      {/* Atmospheric Warm Golden & Maroon Village Sky Layer */}
+      <motion.div
+        style={{ y: bgParallaxY }}
+        className="absolute inset-0 pointer-events-none"
+        aria-hidden="true"
+      >
         <img
           src="/images/hero-andhra-feast.jpg"
           alt=""
-          className="w-full h-full object-cover opacity-20 scale-105"
+          className="w-full h-full object-cover opacity-18 scale-105"
         />
         <div
           className="absolute inset-0"
           style={{
             background:
-              'radial-gradient(circle at 74% 48%, rgba(196, 154, 80, 0.16) 0%, rgba(112, 28, 32, 0.90) 45%, rgba(53, 27, 23, 0.96) 100%)',
+              'radial-gradient(circle at 76% 42%, rgba(238, 219, 180, 0.24) 0%, rgba(196, 154, 80, 0.14) 24%, rgba(112, 28, 32, 0.88) 54%, rgba(53, 27, 23, 0.96) 100%)',
           }}
         />
-      </div>
+        {/* Warm golden village horizon mist */}
+        <div
+          className="absolute inset-x-0 bottom-0 h-44 sm:h-56"
+          style={{
+            background:
+              'linear-gradient(to top, rgba(196, 154, 80, 0.22) 0%, rgba(112, 28, 32, 0.08) 65%, transparent 100%)',
+          }}
+        />
+      </motion.div>
+
+      {/* Traditional Andhra Village Scenery: Left Coconut Trees & Konaseema Hut */}
+      <motion.div
+        style={{ y: palmParallaxY }}
+        initial={prefersReduced ? false : { opacity: 0, x: -24 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ duration: 1, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+        className="absolute bottom-2 left-0 z-[2] pointer-events-none select-none flex items-end opacity-55 sm:opacity-75 lg:opacity-85"
+        aria-hidden="true"
+      >
+        <div className="relative h-44 sm:h-64 md:h-80 lg:h-[370px] -ml-6 sm:-ml-4">
+          <CoconutTreeSvg className="drop-shadow-[0_12px_20px_rgba(0,0,0,0.45)]" />
+        </div>
+        <div className="hidden sm:block w-28 md:w-36 lg:w-44 -ml-14 mb-1 opacity-85">
+          <VillageHutSvg />
+        </div>
+        {/* Subtle distant flying birds */}
+        <svg
+          viewBox="0 0 60 28"
+          className="hidden md:block w-12 h-6 mb-52 -ml-10 text-gold-pale/70"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.6"
+        >
+          <path d="M4 12 Q10 6 16 12 Q22 6 28 12" strokeLinecap="round" />
+          <path d="M32 20 Q37 15 42 20 Q47 15 52 20" strokeLinecap="round" />
+        </svg>
+      </motion.div>
+
+      {/* Traditional Andhra Village Scenery: Right Dravidian Temple Gopuram & Coconut Palm */}
+      <motion.div
+        style={{ y: templeParallaxY }}
+        initial={prefersReduced ? false : { opacity: 0, x: 24 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ duration: 1.05, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
+        className="absolute bottom-2 right-0 z-[2] pointer-events-none select-none flex items-end justify-end"
+        aria-hidden="true"
+      >
+        {/* Subtle entrance lighting aura behind temple */}
+        <motion.div
+          animate={
+            prefersReduced
+              ? undefined
+              : { opacity: [0.35, 0.6, 0.35], scale: [0.97, 1.03, 0.97] }
+          }
+          transition={{ duration: 5.5, repeat: Infinity, ease: 'easeInOut' }}
+          className="absolute right-6 sm:right-14 bottom-4 w-44 h-44 sm:w-72 sm:h-72 rounded-full bg-gold-light/20 blur-3xl"
+        />
+
+        <div className="relative h-48 sm:h-72 md:h-80 lg:h-[365px] -mr-8 sm:-mr-4 md:mr-2 opacity-45 sm:opacity-70 lg:opacity-85">
+          <DravidianTempleGopuramSvg className="h-full w-auto drop-shadow-[0_14px_26px_rgba(30,12,10,0.55)]" />
+        </div>
+
+        <div className="relative h-40 sm:h-60 md:h-72 lg:h-[330px] -ml-14 sm:-ml-16 -mr-6 sm:-mr-4 opacity-55 sm:opacity-75 lg:opacity-85">
+          <CoconutTreeSvg mirror className="drop-shadow-[0_12px_20px_rgba(0,0,0,0.45)]" />
+        </div>
+      </motion.div>
+
+      {/* Soft readability scrim on smaller screens so village art stays decorative */}
+      <div
+        className="absolute inset-0 z-[3] lg:hidden pointer-events-none bg-gradient-to-b from-maroon-dark/55 via-maroon/40 to-maroon-dark/65"
+        aria-hidden="true"
+      />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
@@ -144,16 +238,17 @@ export default function AnimatedHero() {
               alt="Authentic Homemade Andhra Mango Avakaya Pickle Bowl"
             />
             <div className="mt-4 inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brown/75 border border-gold/40 text-xs text-gold-light font-medium backdrop-blur-sm">
-              <span>Signature Avakaya &bull; From ₹225</span>
+              <span>Signature Avakaya &bull; From {formatINR(SIGNATURE_AVAKAYA_PRICE)}</span>
             </div>
           </motion.div>
         </div>
       </div>
 
       {/* Bottom Ornamental Transition */}
-      <div className="absolute bottom-3 inset-x-0 z-10 flex justify-center pointer-events-none">
+      <div className="absolute bottom-6 inset-x-0 z-10 flex justify-center pointer-events-none">
         <OrnamentalDivider light />
       </div>
+      <div className="andhra-floral-strip absolute bottom-0 inset-x-0 z-10 pointer-events-none" aria-hidden="true" />
     </section>
   );
 }

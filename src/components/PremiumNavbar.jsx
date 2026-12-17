@@ -8,6 +8,7 @@ import { useCart } from '../context/CartContext';
 
 const NAV_LINKS = [
   { label: 'Home', to: '/' },
+  { label: 'Catering', to: '/#catering' },
   { label: 'Our Story', to: '/#our-story' },
   { label: 'Pickles', to: '/catalog?category=pickles' },
   { label: 'Podis', to: '/catalog?category=podis' },

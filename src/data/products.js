@@ -79,7 +79,7 @@ export const PRODUCTS = [
       '/images/hero-andhra-feast.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 225, '500g': 425, '1kg': 800 },
+    prices: { '250g': 245, '500g': 445, '1kg': 830 },
   },
   {
     id: 'gongura-pickle',
@@ -114,7 +114,7 @@ export const PRODUCTS = [
       '/images/gallery/ceramic-jar.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 185, '500g': 359, '1kg': 669 },
+    prices: { '250g': 205, '500g': 379, '1kg': 699 },
   },
   {
     id: 'tomato-pickle',
@@ -149,7 +149,7 @@ export const PRODUCTS = [
       '/images/gallery/ceramic-jar.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 165, '500g': 329, '1kg': 619 },
+    prices: { '250g': 185, '500g': 349, '1kg': 649 },
   },
   {
     id: 'lemon-pickle',
@@ -183,7 +183,7 @@ export const PRODUCTS = [
       '/images/gallery/ceramic-jar.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 165, '500g': 329, '1kg': 619 },
+    prices: { '250g': 185, '500g': 349, '1kg': 649 },
   },
   {
     id: 'ginger-pickle',
@@ -218,7 +218,7 @@ export const PRODUCTS = [
       '/images/gallery/ceramic-jar.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 165, '500g': 329, '1kg': 619 },
+    prices: { '250g': 185, '500g': 349, '1kg': 649 },
   },
   {
     id: 'amla-pickle',
@@ -252,7 +252,7 @@ export const PRODUCTS = [
       '/images/gallery/ceramic-jar.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 175, '500g': 339, '1kg': 639 },
+    prices: { '250g': 195, '500g': 359, '1kg': 669 },
   },
   {
     id: 'dosakaya-pickle',
@@ -287,7 +287,7 @@ export const PRODUCTS = [
       '/images/gallery/ceramic-jar.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 165, '500g': 329, '1kg': 619 },
+    prices: { '250g': 185, '500g': 349, '1kg': 649 },
   },
   {
     id: 'cauliflower-pickle',
@@ -322,7 +322,7 @@ export const PRODUCTS = [
       '/images/gallery/ceramic-jar.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 175, '500g': 339, '1kg': 639 },
+    prices: { '250g': 195, '500g': 359, '1kg': 669 },
   },
   {
     id: 'drumstick-pickle',
@@ -357,7 +357,7 @@ export const PRODUCTS = [
       '/images/gallery/ceramic-jar.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 195, '500g': 400, '1kg': 719 },
+    prices: { '250g': 215, '500g': 420, '1kg': 749 },
   },
   {
     id: 'garlic-pickle',
@@ -392,7 +392,7 @@ export const PRODUCTS = [
       '/images/gallery/ceramic-jar.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 195, '500g': 379, '1kg': 719 },
+    prices: { '250g': 215, '500g': 399, '1kg': 749 },
   },
   {
     id: 'red-chilli-pickle',
@@ -427,7 +427,7 @@ export const PRODUCTS = [
       '/images/gallery/ceramic-jar.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 165, '500g': 329, '1kg': 619 },
+    prices: { '250g': 185, '500g': 349, '1kg': 649 },
   },
   {
     id: 'green-chilli-pickle',
@@ -461,7 +461,7 @@ export const PRODUCTS = [
       '/images/gallery/ceramic-jar.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 165, '500g': 329, '1kg': 619 },
+    prices: { '250g': 185, '500g': 349, '1kg': 649 },
   },
 
   // =========================================================================
@@ -499,7 +499,7 @@ export const PRODUCTS = [
       '/images/gallery/rice-ghee-podi.jpg',
       '/images/hero-andhra-feast.jpg',
     ],
-    prices: { '250g': 175, '500g': 335, '1kg': 649 },
+    prices: { '250g': 195, '500g': 355, '1kg': 679 },
   },
   {
     id: 'palli-podi',
@@ -533,7 +533,7 @@ export const PRODUCTS = [
       '/images/gallery/rice-ghee-podi.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 175, '500g': 335, '1kg': 649 },
+    prices: { '250g': 195, '500g': 355, '1kg': 679 },
   },
   {
     id: 'idli-karam-podi',
@@ -567,7 +567,7 @@ export const PRODUCTS = [
       '/images/gallery/rice-ghee-podi.jpg',
       '/images/hero-andhra-feast.jpg',
     ],
-    prices: { '250g': 165, '500g': 325, '1kg': 629 },
+    prices: { '250g': 185, '500g': 345, '1kg': 659 },
   },
   {
     id: 'karivepaku-podi',
@@ -601,7 +601,7 @@ export const PRODUCTS = [
       '/images/gallery/rice-ghee-podi.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 175, '500g': 349, '1kg': 679 },
+    prices: { '250g': 195, '500g': 369, '1kg': 709 },
   },
   {
     id: 'vellulli-karam-podi',
@@ -635,7 +635,7 @@ export const PRODUCTS = [
       '/images/gallery/rice-ghee-podi.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 185, '500g': 365, '1kg': 709 },
+    prices: { '250g': 205, '500g': 385, '1kg': 739 },
   },
   {
     id: 'nuvvula-podi',
@@ -669,7 +669,7 @@ export const PRODUCTS = [
       '/images/gallery/rice-ghee-podi.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 175, '500g': 335, '1kg': 649 },
+    prices: { '250g': 195, '500g': 355, '1kg': 679 },
   },
   {
     id: 'kobbari-podi',
@@ -703,7 +703,7 @@ export const PRODUCTS = [
       '/images/gallery/rice-ghee-podi.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 165, '500g': 325, '1kg': 629 },
+    prices: { '250g': 185, '500g': 345, '1kg': 659 },
   },
   {
     id: 'munagaku-podi',
@@ -737,7 +737,7 @@ export const PRODUCTS = [
       '/images/gallery/rice-ghee-podi.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 185, '500g': 365, '1kg': 699 },
+    prices: { '250g': 205, '500g': 385, '1kg': 729 },
   },
   {
     id: 'gongura-karam-podi',
@@ -771,7 +771,7 @@ export const PRODUCTS = [
       '/images/gallery/rice-ghee-podi.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 195, '500g': 379, '1kg': 719 },
+    prices: { '250g': 215, '500g': 399, '1kg': 749 },
   },
   {
     id: 'prawns-podi',
@@ -805,7 +805,7 @@ export const PRODUCTS = [
       '/images/nonveg/prawns-pickle.jpg',
       '/images/gallery/rice-ghee-podi.jpg',
     ],
-    prices: { '250g': 299, '500g': 579, '1kg': 1099 },
+    prices: { '250g': 319, '500g': 599, '1kg': 1129 },
   },
 
   // =========================================================================
@@ -844,7 +844,7 @@ export const PRODUCTS = [
       '/images/gallery/ceramic-jar.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 429, '500g': 769, '1kg': 1349 },
+    prices: { '250g': 449, '500g': 789, '1kg': 1379 },
   },
   {
     id: 'chicken-boneless-pickle',
@@ -879,7 +879,7 @@ export const PRODUCTS = [
       '/images/gallery/ceramic-jar.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 479, '500g': 829, '1kg': 1449 },
+    prices: { '250g': 499, '500g': 849, '1kg': 1479 },
   },
   {
     id: 'gongura-chicken-pickle',
@@ -913,7 +913,7 @@ export const PRODUCTS = [
       '/images/pickles/gongura-pickle.jpg',
       '/images/gallery/ceramic-jar.jpg',
     ],
-    prices: { '250g': 529, '500g': 879, '1kg': 1549 },
+    prices: { '250g': 549, '500g': 899, '1kg': 1579 },
   },
   {
     id: 'mutton-pickle-bone',
@@ -948,7 +948,7 @@ export const PRODUCTS = [
       '/images/gallery/ceramic-jar.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 579, '500g': 1049, '1kg': 1999 },
+    prices: { '250g': 599, '500g': 1069, '1kg': 2029 },
   },
   {
     id: 'mutton-boneless-pickle',
@@ -983,7 +983,7 @@ export const PRODUCTS = [
       '/images/gallery/ceramic-jar.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 679, '500g': 1199, '1kg': 2299 },
+    prices: { '250g': 699, '500g': 1219, '1kg': 2329 },
   },
   {
     id: 'prawns-pickle',
@@ -1018,7 +1018,7 @@ export const PRODUCTS = [
       '/images/gallery/ceramic-jar.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 529, '500g': 899, '1kg': 1699 },
+    prices: { '250g': 549, '500g': 919, '1kg': 1729 },
   },
   {
     id: 'fish-pickle',
@@ -1053,7 +1053,7 @@ export const PRODUCTS = [
       '/images/gallery/ceramic-jar.jpg',
       '/images/our-story-kitchen.jpg',
     ],
-    prices: { '250g': 479, '500g': 849, '1kg': 1599 },
+    prices: { '250g': 499, '500g': 869, '1kg': 1629 },
   },
 ];
 
